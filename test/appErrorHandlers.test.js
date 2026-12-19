@@ -350,8 +350,8 @@ describe('AppErrorHandlers', function () {
       const err = new Error('violates row-level security policy for table "user_roles"');
       err.code = '42501';
       err.details = {
-        sql: 'INSERT INTO institutions.user_roles ...',
-        table: 'institutions.user_roles',
+        sql: 'INSERT INTO reviewer.requests ...',
+        table: 'reviewer.requests',
       };
       next(err);
     });
